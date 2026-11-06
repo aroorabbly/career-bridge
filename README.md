@@ -15,7 +15,7 @@ SmartJobPortal/
 ```
 
 ## ✨ Features
-
+.
 ### 👨‍🎓 Student Portal
 - Register/Login with JWT authentication
 - Create profile & upload resume (PDF)
